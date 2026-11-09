@@ -1,31 +1,56 @@
 export const PROFILE = {
   name: "정다진",
   tagline: "Embedded · AI Software Engineer  ·  Web Developer",
-  headline: "기술의 경계를 넘나드는 \n독보적인 스펙트럼",
-  subheadline: "펌웨어 레벨 제어부터 웹 풀스택, 온디바이스 AI까지.\n문제를 해결하기 위해 필요한 모든 레이어를 깊이 있게 개발합니다.",
-  mainRole: "AI SW & Firmware Developer",
-  subRole: "MLOps / Infra",
-  tags: ["C/C++", "Python", "Jetson Nano", "RTOS", "PyTorch", "TensorFlow", "Linux"],
+  headline: "AI를 실제 기기와 서비스에서\n동작하게 만드는 개발자",
+  subheadline: "임베디드 제어와 온디바이스 추론 최적화부터\nAI Agent 개발 및 서비스 운영까지 경험했습니다.",
+  platform: "Embedded / Android / Linux",
+  mainRole: "Embedded & AI Software",
+  subRole: "Agent Development / Service Operations",
+  tags: ["C/C++", "Python", "STM32", "Jetson Orin Nano", "ONNX", "MCP", "Linux"],
   about: {
     avatar: "/assets/dajin.jpg",
-    intro: "하드웨어 제어부터 웹 풀스택까지 도메인의 경계 없이 실무 기술 레이어를 확장해 왔습니다. 시스템 전체 구조(End-to-End)를 이해하는 넓은 시야로 최적의 엔지니어링 솔루션을 도출합니다.",
+    intro: "AI 모델을 실제 기기와 서비스에 연결하는 개발자입니다. " +
+          "스마트 모니터암의 제어 안정화와 모바일 추론 최적화를 수행했고 " +
+          "SSAFY 실습코치로 채용정보 AI Agent 운영과 AIoT 교보재 자동검사 시스템 개발을 경험했습니다.",
     skills: {
       "Embedded Hardware & Systems": ["STM32", "Jetson Orin Nano", "Raspberry Pi", "ROS", "Linux Environment"],
       "AI Models & Optimization": ["YOLO (v5/v8/v11)", "PyTorch", "TensorRT Engine", "ONNX Optimization", "Python / FastAPI"],
       "Web Full-Stack Development": ["JavaScript", "React.js", "Java / Spring Boot", "Node.js"],
-      "Tools & Core Languages": ["C/C++", "Android NDK", "Git", "Docker", "CMake"]
+      "Tools & Core Languages": ["C/C++", "Android NDK", "Git", "Docker", "CMake"],
+      "AI Agent & Operations": ["MCP", "Playwright", "Discord Bot", "GitLab Wiki"],
+      "Hardware Prototyping": ["CAD", "3D Printing", "Sensor Integration"]
     },
+    experience: [
+      {
+        title: "SSAFY 실습코치",
+        period: "2026.06 - 현재", 
+        responsibilities: [
+          "Playwright 기반 채용공고 수집 기능을 MCP Tool로 분리하고 AI Agent와 연동",
+          "테스트 환경 구성과 Agent-Bot 및 Admin-Bot 배포",
+          "메인 서버 이전 및 설치, 배포, 오류 해결 절차 문서화",
+          "AIoT 교보재 자동검사 시스템 설계 및 개발"
+        ]
+      },
+      {
+        title: "블루프린트랩 인턴",
+        period: "2021.12 - 2022.12",
+        responsibilities: [
+          "AI 가상안경 서비스의 웹 풀스택 개발",
+          "AI 얼굴 인식 최적화"
+        ]
+      }
+    ],
     certifications: [
       { name: "정보처리기사", issuer: "한국산업인력공단" },
       { name: "SQLD (SQL 개발자)", issuer: "한국데이터산업진흥원" },
       { name: "ADsP (데이터분석 준전문가)", issuer: "한국데이터산업진흥원" },
-      { name: "TOEIC Speaking IH", issuer: "YBM (어학 성적)" }
+      { name: "SW Professional B형", issuer: "삼성전자" },
+      { name: "TOEIC Speaking IH (150점)", issuer: "YBM" }
     ],
     timeline: [
-      { date: "2025.07 - 현재", title: "삼성 청년 SW·AI 아카데미(SSAFY) 14기", desc: "임베디드 트랙" },
+      { date: "2025.07 - 2026.06", title: "삼성 청년 SW·AI 아카데미(SSAFY) 14기", desc: "임베디드 트랙" },
       { date: "2024.06 - 2024.12", title: "LG전자 DX School 1기 수료", desc: "데이터 분석을 통한 BX, CX, DX 전략 수립" },
       { date: "2019.03 - 2023.08", title: "아주대학교 졸업", desc: "물리학과 & 소프트웨어학과 전공" },
-      { date: "2021.12 - 2022.12", title: "블루프린트랩 인턴", desc: "웹 풀스택 개발 & AI 얼굴 인식 최적화" },
       { date: "2014.03 - 2017.02", title: "서울 세화여자 고등학교 졸업", desc: "자율형 사립고" }
     ],
     contacts: [
@@ -141,7 +166,7 @@ export const PROJECTS = [
     accentLight: "#EDFAF3",
     category: "On-Device AI",
     headline: "온디바이스 AI 기반 영상 통화 중 실시간 딥페이크 및 딥보이스 탐지 및 차단으로 적극적인 보호 대응 서비스",
-    description: "딥페이크와 딥보이스를 활용한 신종 AI 보이스피싱 범죄가 급증하고 있습니다. 조사에 따르면 전 세계 인구의 0.01%만이 딥페이크를 정확하게 식별할 수 있으며, 최근 캄보디아 조직형 사기단 사건에서는 딥페이크 영상통화를 통해 100억 원 규모의 대형 피해가 발생했습니다. 남녀노소 누구나 무방비로 노출될 수 있는 위험을 방지하기 위해, 통화 중 실시간으로 위조를 판별하고 차단하는 '적극적인 대응 서비스'가 필요합니다. 탐지부터 보호까지 한번에 적극적으로 도와주는, OnGuard를 소개합니다.",
+    description: "영상통화 중 딥페이크 위험을 탐지하고 사용자 보호 기능으로 연결하는 서비스입니다. 모바일 기기에서 영상 분석과 음성 전사를 수행하고 대화 내용의 위험 태깅에 LLM을 연동했습니다. 제한된 단말 자원에서 추론 지연을 줄이기 위한 모델 최적화와 하드웨어 가속을 다뤘습니다.",
     stats: [
       { label: "아키텍처", value: "Clean / Android NDK / SDK" },
       { label: "가속화 전 Latency", value: "8,050 ms (Max Bottleneck)" },
@@ -322,5 +347,156 @@ export const PROJECTS = [
         ],
       },
     ],
+  },
+  {
+    id: "career-agent",
+    index: "04",
+    title: "채용정보 AI Agent",
+    subtitle: "Job Search Agent for SSAFY Alumni",
+    tags: ["Playwright", "MCP", "AI Agent", "Discord Bot", "GitLab Wiki"],
+    accentColor: "#7C3AED",
+    accentLight: "#F3EEFF",
+    category: "CASE STUDY / AI AGENT OPERATIONS",
+    headline: "최신 채용공고 검색부터 배포와 운영까지 연결한 AI Agent",
+    description:
+      "수료생들이 여러 채용 사이트를 반복 방문하는 불편을 줄이기 위해 " +
+      "최신 공고를 조회하는 AI Agent를 개발하고 운영했습니다. " +
+      "공고 수집 기능을 도구로 분리해 Agent와 연동하고 " +
+      "테스트 환경 구성부터 서버 배포와 운영 문서화까지 수행했습니다.",
+    stats: [
+      { label: "정보 수집", value: "Playwright" },
+      { label: "Agent 연동", value: "MCP Tool" },
+      { label: "서비스 접점", value: "Discord Bot" },
+      { label: "담당 범위", value: "기능 개발 / 배포 / 운영" }
+    ],
+    features: [
+      {
+        icon: "■",
+        title: "최신 채용공고 조회",
+        desc:
+          "Playwright로 채용공고를 직접 수집하고 " +
+          "검색 기능을 MCP Tool로 분리해 Agent가 호출하도록 구성했습니다.",
+        badge: "Tool Integration"
+      },
+      {
+        icon: "■",
+        title: "테스트 환경 분리와 배포",
+        desc:
+          "기존 Bot과 서버 구조를 분석하고 별도 테스트 환경에서 기능을 검증한 뒤 " +
+          "Agent-Bot과 Admin-Bot을 배포했습니다.",
+        badge: "Deployment"
+      },
+      {
+        icon: "■",
+        title: "운영 절차 문서화",
+        desc:
+          "메인 서버 이전을 수행하고 설치와 배포 및 오류 해결 과정을 " +
+          "GitLab Wiki에 정리했습니다.",
+        badge: "Operations"
+      }
+    ],
+    sections: [
+      {
+        part: "Part I",
+        title: "Problem & Implementation",
+        subtitle: "반복 검색을 도구 호출 기반의 서비스로 전환",
+        items: [
+          {
+            sectionNum: "SECTION 01",
+            sectionTitle: "변경되는 정보를 직접 조회하도록 설계",
+            content:
+              "채용정보는 수시로 변경되므로 모델의 기존 지식만으로 답변하는 방식에는 " +
+              "한계가 있었습니다. Playwright 기반 검색 기능을 MCP Tool로 구성해 " +
+              "사용자 질문에 따라 Agent가 최신 공고를 조회하도록 연결했습니다."
+          },
+          {
+            sectionNum: "SECTION 02",
+            sectionTitle: "기존 서비스 구조 분석과 운영 환경 이전",
+            content:
+              "기존 Discord Bot과 서버 구성을 분석한 뒤 별도 테스트 환경을 구성했습니다. " +
+              "기능 검증 이후 Bot 배포와 메인 서버 이전을 수행했고 " +
+              "다른 개발자가 환경을 구성하고 오류에 대응할 수 있도록 운영 절차를 문서화했습니다."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    id: "aiot-inspection",
+    index: "05",
+    title: "AIoT 교보재 자동검사 시스템",
+    subtitle: "Hardware Inspection Automation",
+    tags: [
+      "Raspberry Pi",
+      "Jetson Orin Nano",
+      "Sensor",
+      "CAD",
+      "3D Printing"
+    ],
+    accentColor: "#D97706",
+    accentLight: "#FFF7E6",
+    category: "CASE STUDY / EMBEDDED SYSTEMS",
+    headline: "반복되는 교보재 수동 검수를 자동 판별 구조로 개선",
+    description:
+      "수동 검수 이후에도 반복되는 교보재 불량을 해결하기 위해 " +
+      "여러 장비에 재사용할 수 있는 자동검사 시스템을 제안하고 구현했습니다. " +
+      "장치별 정상 판정 기준을 정의하고 검사 회로와 거치 구조 및 검사 소프트웨어를 개발했습니다.",
+    stats: [
+      { label: "검사 보드", value: "Raspberry Pi / Jetson" },
+      { label: "검사 항목", value: "응답 / 온도 / 센서 동작" },
+      { label: "구조 제작", value: "CAD / 3D Printing" },
+      { label: "담당 범위", value: "제안 / 설계 / 구현" }
+    ],
+    features: [
+      {
+        icon: "■",
+        title: "장치별 정상 판정 기준 정의",
+        desc:
+          "반복되는 불량을 장치별로 분류하고 보드 응답과 온도 및 " +
+          "초음파 센서와 LED의 동작을 검사 항목으로 정리했습니다.",
+        badge: "Inspection Criteria"
+      },
+      {
+        icon: "■",
+        title: "검사 회로와 거치 구조 제작",
+        desc:
+          "회로 설계와 CAD를 학습해 검사 장치를 설계했습니다. " +
+          "3D 프린팅 후 실제 장비에 맞춰 크기와 배선 위치를 반복 수정했습니다.",
+        badge: "Hardware Design"
+      },
+      {
+        icon: "■",
+        title: "소프트웨어 기반 자동 판별",
+        desc:
+          "Raspberry Pi와 Jetson Orin Nano의 응답 및 온도와 " +
+          "센서 및 LED의 동작 여부를 소프트웨어에서 자동 판별하도록 구현했습니다.",
+        badge: "Test Automation"
+      }
+    ],
+    sections: [
+      {
+        part: "Part I",
+        title: "Problem & Implementation",
+        subtitle: "반복 가능한 검사 기준과 장치 구현",
+        items: [
+          {
+            sectionNum: "SECTION 01",
+            sectionTitle: "반복되는 수동 검사 문제 발견",
+            content:
+              "수동 검수를 마친 교보재에서도 불량이 반복됐습니다. " +
+              "장비를 하나씩 다시 연결해 확인하는 과정이 반복되어 " +
+              "여러 교보재에 공통으로 적용할 수 있는 자동검사 구조를 제안했습니다."
+          },
+          {
+            sectionNum: "SECTION 02",
+            sectionTitle: "하드웨어 제작과 검사 로직 통합",
+            content:
+              "장치별 정상 판정 기준을 정한 뒤 검사 회로와 거치 구조를 설계했습니다. " +
+              "실제 장비를 연결하며 구조와 배선을 보완하고 " +
+              "보드와 센서의 동작 여부를 자동 판별하는 소프트웨어를 결합했습니다."
+          }
+        ]
+      }
+    ]
   }
 ];

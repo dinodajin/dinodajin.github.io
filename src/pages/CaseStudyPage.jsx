@@ -106,7 +106,7 @@ export default function CaseStudyPage({ project, onClose, onPrev, onNext, hasPre
         {/* 유동적 파트 컴포넌트 분기 채널 */}
         {project.sections.map(part => (
           (project.id === "onguard" && part.part === "Part II")
-            ? <InteractivePartII key={part.part} part={part} project={project} accent={ac} accentLight={al} />
+            ? <InteractivePartII key={`${project.id}-${part.part}`} part={part} project={project} accent={ac} accentLight={al} />
             : <PartBlock key={part.part} part={part} project={project} accent={ac} accentLight={al} />
         ))}
       </div>
@@ -224,7 +224,7 @@ function InteractivePartII({ part, project, accent, accentLight }) {
                 {isLive && (
                   <div style={{ display: "inline-flex", alignItems: "center", gap: "4px", marginTop: "6px", fontFamily: "'JetBrains Mono', monospace", fontSize: "8px", fontWeight: 600, color: accent, background: accentLight, padding: "2px 7px", borderRadius: "3px" }}>
                     <span style={{ width: "5px", height: "5px", borderRadius: "50%", background: accent, display: "inline-block" }} />
-                    LIVE SIM
+                    성능 비교
                   </div>
                 )}
               </button>
@@ -414,16 +414,16 @@ function LatencySimulator({ item, project, accent }) {
             </div>
 
             <div style={{ position: "absolute", top: "12px", left: "12px", background: "rgba(11,12,14,0.9)", color: "#fff", fontSize: "8px", fontFamily: "'JetBrains Mono', monospace", padding: "3px 8px", borderRadius: "4px", fontWeight: 600, border: "1px solid #222" }}>
-              ● LIVE METRIC DRAWING
+              설명용 애니메이션 / 실시간 측정 아님
             </div>
           </div>
 
           <div style={{ padding: "10px 14px", background: "#0B0C0E", borderTop: "1px solid #222", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "9px", color: mode ? "#73BF69" : "#E0B356", fontWeight: 600 }}>
-              {mode ? "✓ HTP 가속 활성화: Avg Latency 748ms 지점 수렴 실측" : "⚠ CPU 런타임 병목: Max Latency 8.05s 상단 임계 계측"}
+              {mode ? "QNN 가속 모드 설명" : "CPU 실행 모드 설명"}
             </span>
             <span style={{ fontSize: "8px", fontFamily: "'JetBrains Mono', monospace", color: "#4A4E57" }}>
-              1000x620 RESOLUTION SYNC
+              ILLUSTRATIVE ANIMATION
             </span>
           </div>
         </div>

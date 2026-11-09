@@ -53,6 +53,35 @@ export default function AboutPage({ onClose }) {
 
         <hr style={{ border: "none", borderTop: "1px solid #E4E2D8", marginBottom: "40px" }} />
 
+        {/* Professional Experience */}
+        <section style={{ marginBottom: "48px" }}>
+          <MonoLabel style={{ display: "block", marginBottom: "20px" }}>
+            Professional Experience
+          </MonoLabel>
+          <div style={{ display: "grid", gap: "16px" }}>
+            {about.experience.map((experience) => (
+              <article key={experience.title} style={{
+                background: "#fff", border: "1px solid #E4E2D8",
+                borderRadius: "12px", padding: "24px"
+              }}>
+                <h2 style={{ fontSize: "18px", marginBottom: "8px" }}>
+                  {experience.title}
+                </h2>
+                <p style={{ fontSize: "13px", color: "#7A7870", marginBottom: "16px" }}>
+                  {experience.period}
+                </p>
+                <ul style={{ paddingLeft: "20px", fontSize: "14px", color: "#5A5850", lineHeight: 1.8 }}>
+                  {experience.responsibilities.map((responsibility) => (
+                    <li key={responsibility}>{responsibility}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <hr style={{ border: "none", borderTop: "1px solid #E4E2D8", marginBottom: "40px" }} />
+
         {/* Section 2: Skills */}
         <div style={{ marginBottom: "48px" }}>
           <MonoLabel style={{ display: "block", marginBottom: "20px" }}>Technical Skills</MonoLabel>
@@ -72,6 +101,23 @@ export default function AboutPage({ onClose }) {
 
         <hr style={{ border: "none", borderTop: "1px solid #E4E2D8", marginBottom: "40px" }} />
 
+        {/* Section 4: Education */}
+        <div style={{ marginBottom: "48px" }}>
+          <MonoLabel style={{ display: "block", marginBottom: "24px" }}>Education</MonoLabel>
+          <div style={{ display: "flex", flexDirection: "column", gap: "24px", borderLeft: "2px solid #E4E2D8", paddingLeft: "20px", marginLeft: "8px" }}>
+            {about.timeline.map((item, idx) => (
+              <div key={idx} style={{ position: "relative" }}>
+                <div style={{ position: "absolute", width: "10px", height: "10px", background: "#1a1a1a", borderRadius: "50%", left: "-26px", top: "5px" }} />
+                <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", color: "#9A9890", display: "block", marginBottom: "4px" }}>{item.date}</span>
+                <h3 style={{ fontSize: "16px", fontWeight: 700, marginBottom: "4px" }}>{item.title}</h3>
+                <p style={{ fontSize: "14px", color: "#5A5850" }}>{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <hr style={{ border: "none", borderTop: "1px solid #E4E2D8", marginBottom: "40px" }} />
+
         {/* Section 3: Certifications */}
         <div style={{ marginBottom: "48px" }}>
           <MonoLabel style={{ display: "block", marginBottom: "20px" }}>Certifications & Language</MonoLabel>
@@ -80,23 +126,6 @@ export default function AboutPage({ onClose }) {
               <div key={idx} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "12px 16px", background: "#fff", border: "1px solid #E4E2D8", borderRadius: "8px" }}>
                 <span style={{ fontSize: "14px", fontWeight: 700, color: "#1a1a1a" }}>{cert.name}</span>
                 <span style={{ fontSize: "12px", color: "#9A9890" }}>{cert.issuer}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <hr style={{ border: "none", borderTop: "1px solid #E4E2D8", marginBottom: "40px" }} />
-
-        {/* Section 4: Education & Experience */}
-        <div style={{ marginBottom: "48px" }}>
-          <MonoLabel style={{ display: "block", marginBottom: "24px" }}>Education & Experience</MonoLabel>
-          <div style={{ display: "flex", flexDirection: "column", gap: "24px", borderLeft: "2px solid #E4E2D8", paddingLeft: "20px", marginLeft: "8px" }}>
-            {about.timeline.map((item, idx) => (
-              <div key={idx} style={{ position: "relative" }}>
-                <div style={{ position: "absolute", width: "10px", height: "10px", background: "#1a1a1a", borderRadius: "50%", left: "-26px", top: "5px" }} />
-                <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "12px", color: "#9A9890", display: "block", marginBottom: "4px" }}>{item.date}</span>
-                <h3 style={{ fontSize: "16px", fontWeight: 700, marginBottom: "4px" }}>{item.title}</h3>
-                <p style={{ fontSize: "14px", color: "#5A5850" }}>{item.desc}</p>
               </div>
             ))}
           </div>
