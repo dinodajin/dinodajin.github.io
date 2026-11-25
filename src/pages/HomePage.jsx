@@ -78,22 +78,37 @@ export default function HomePage({ onNavigate, onNavigateAbout }) {
 
       {/* 엔지니어 소개 대형 배너 버튼 */}
       <div style={{ marginBottom: "48px" }}>
-        <button
-          onClick={onNavigateAbout}
+        <a
+          href="#projects"
           onMouseEnter={() => setBtnHov(true)}
           onMouseLeave={() => setBtnHov(false)}
           style={{
-            display: "inline-flex", alignItems: "center", gap: "12px",
-            padding: "14px 24px", background: btnHov ? "#1a1a1a" : "transparent",
-            color: btnHov ? "#fff" : "#1a1a1a", border: "1.5px solid #1a1a1a",
-            borderRadius: "30px", cursor: "pointer", fontSize: "14px", fontWeight: 700,
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "12px",
+            padding: "14px 24px",
+            background: btnHov ? "#1a1a1a" : "transparent",
+            color: btnHov ? "#fff" : "#1a1a1a",
+            border: "1.5px solid #1a1a1a",
+            borderRadius: "30px",
+            fontSize: "14px",
+            fontWeight: 700,
+            textDecoration: "none",
             transition: "all 0.2s cubic-bezier(0.16, 1, 0.3, 1)",
-            boxShadow: btnHov ? "0 4px 12px rgba(0,0,0,0.15)" : "none"
+            boxShadow: btnHov ? "0 4px 12px rgba(0,0,0,0.15)" : "none",
           }}
         >
-          <span>엔지니어 소개 및 이력(About) 확인하기</span>
-          <span style={{ transform: btnHov ? "translateX(4px)" : "none", transition: "transform 0.2s" }}>→</span>
-        </button>
+          <span>프로젝트 {PROJECTS.length}개 보기</span>
+          <span
+            aria-hidden="true"
+            style={{
+              transform: btnHov ? "translateY(3px)" : "none",
+              transition: "transform 0.2s",
+            }}
+          >
+            ↓
+          </span>
+        </a>
       </div>
 
       <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginBottom: "48px" }}>
@@ -114,7 +129,7 @@ export default function HomePage({ onNavigate, onNavigateAbout }) {
       </div>
 
       {/* Case Study Project List */}
-      <div>
+      <div id="projects">
         <MonoLabel style={{ display: "block", marginBottom: "20px" }}>Selected Case Studies</MonoLabel>
         {PROJECTS.map((p, i) => (
           <ProjectRow key={p.id} project={p} onClick={() => onNavigate(i)} />
@@ -139,9 +154,29 @@ function ProjectRow({ project, onClick }) {
     >
       <MonoLabel style={{ fontSize: "12px", color: hov ? project.accentColor : "#9A9890" }}>{project.index}</MonoLabel>
       <div>
-        <div style={{ display: "flex", alignItems: "baseline", gap: "12px", marginBottom: "8px" }}>
-          <span style={{ fontSize: "19px", fontWeight: 700, color: hov ? project.accentColor : "#1a1a1a", transition: "color 0.16s" }}>{project.title}</span>
-          <MonoLabel style={{ fontSize: "10px" }}>{project.subtitle}</MonoLabel>
+        <div style={{ marginBottom: "10px" }}>
+          <span
+            style={{
+              fontSize: "19px",
+              fontWeight: 700,
+              color: hov ? project.accentColor : "#1a1a1a",
+              transition: "color 0.16s",
+            }}
+          >
+            {project.title}
+          </span>
+
+          <p
+            style={{
+              margin: "4px 0 0",
+              fontSize: "15px",
+              lineHeight: 1.6,
+              color: "#5A5850",
+              wordBreak: "keep-all",
+            }}
+          >
+            {project.subtitle}
+          </p>
         </div>
         <div style={{ display: "flex", gap: "5px", flexWrap: "wrap" }}>
           {project.tags.map(t => (
